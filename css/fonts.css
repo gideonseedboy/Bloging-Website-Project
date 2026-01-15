@@ -1,0 +1,63 @@
+  
+/*-------------------font-family: Abel;-------------------- */
+
+@font-face{
+    font-family: Abel;
+    src: url('../fonts/Abel/Abel-Regular.ttf');
+}
+
+
+/*-------------------font-family: AlumniSans;-------------------- */
+
+@font-face{
+    font-family: Anton;
+    src: url('../fonts/Anton/Anton-Regular.ttf');
+}
+
+
+/*-------------------font-family: JosefinSans;-------------------- */
+
+@font-face{
+    font-family: JosefinSans;
+    src: url('../fonts/JosefinSans/JosefinSans-VariableFont_wght.ttf');
+}
+
+
+
+/*-------------------font-family: LexendDeca;-------------------- */
+
+
+@font-face{
+    font-family:LexendDeca;
+    src: url('../fonts/Lexend_Deca/LexendDeca-VariableFont_wght.ttf');
+}
+
+
+
+
+/*-------------------font-family: Livvic;-------------------- */
+
+
+@font-face{
+    font-family:Livvic;
+    src: url('../fonts/Livvic/Livvic-Regular.ttf');
+}
+
+
+/*-------------------font-family: OpenSans;-------------------- */
+
+
+@font-face{
+    font-family:OpenSans;
+    src: url('../fonts/OpenSans/OpenSans-Regular.ttf');
+}
+
+
+
+
+/*-------------------font-family: Lobster;-------------------- */
+
+@font-face{
+    font-family: Lobster;
+    src: url('../fonts/Lobster/Lobster-Regular.ttf');
+}
